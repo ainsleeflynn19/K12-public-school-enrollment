@@ -30,16 +30,16 @@ county_colors <- colorNumeric(
 # Sidebar with geographic selection
     sidebarLayout(
       sidebarPanel(
-        radioButtons(inputId = "geography",
-                     label = "Which Geographic Level would you like to analyze?",
-                     choices = c("State", "County")),
-        
-       strong("Research Question:"),
+        strong("Research Question:"),
 p("How has the percentage of K-12 students enrolled 
   in public schools changed from 2009 to 2024, and 
   how have these trends varied across U.S. states 
   and counties?"),
-
+        
+        radioButtons(inputId = "geography",
+                     label = "Which Geographic Level would you like to analyze?",
+                     choices = c("State", "County")),
+        
         helpText("This Shiny App explores trends in K-12 public 
          school enrollment across the United States from 
          2009 to 2024. You may select a geographic level (state or county) 
