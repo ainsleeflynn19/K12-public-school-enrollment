@@ -13,12 +13,14 @@ school_county_map <- readRDS("county_map.rds")
 school_colors <- colorNumeric(
   palette = "mako",
   domain = school_map$avg_percent
+  reverse = TRUE
 )
 
 # county map colors 
 county_colors <- colorNumeric(
   palette = "mako",
   domain = school_county_map$avg_percent
+  reverse = TRUE
 )
   
 # UI
